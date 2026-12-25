@@ -45,7 +45,7 @@
     "releaseNotes": {
       "name": "README",
       "text": "README",
-      "uri": "https://ta-ibm-secretserver.readthedocs.io/en/latest/releasenotes.html"
+      "uri": "https://diogofgm.github.io/TA-ibm_secretserver/releasenotes.html"
     }
   },
   "dependencies": null,
